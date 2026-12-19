@@ -40,3 +40,6 @@ button:hover {box-shadow:inset 0 0 0 2px #968aed}
   ul {gap:4px}
   .avatar {width:80px; height:80px; margin-top:-40px; font-size:26px}
 }
+nav {display:flex; justify-content:center; gap:clamp(12px,5vw,26px); flex-wrap:wrap; margin-top:12px}
+nav a {font-size:13px; font-weight:600; color:var(--purple); line-height:44px}
+footer {padding-bottom:14px}

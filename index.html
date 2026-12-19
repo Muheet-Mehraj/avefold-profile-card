@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Muheet Mehraj · Software Engineer</title>
+  <title>Muheet Mehraj · Backend Software Engineer</title>
   <link rel="icon" href="data:,">
   <script>(() => {
   const system = matchMedia('(prefers-color-scheme: dark)');
@@ -82,6 +82,9 @@ button:hover {box-shadow:inset 0 0 0 2px #968aed}
   ul {gap:4px}
   .avatar {width:80px; height:80px; margin-top:-40px; font-size:26px}
 }
+nav {display:flex; justify-content:center; gap:clamp(12px,5vw,26px); flex-wrap:wrap; margin-top:12px}
+nav a {font-size:13px; font-weight:600; color:var(--purple); line-height:44px}
+footer {padding-bottom:14px}
 </style>
 </head>
 <body>
@@ -121,8 +124,8 @@ button:hover {box-shadow:inset 0 0 0 2px #968aed}
     </header>
     <div class="avatar" aria-hidden="true">MM</div>
     <h1><span id="first">Muheet</span> <span id="last">Mehraj</span></h1>
-    <p id="role">Software Engineer</p>
-    <ul aria-label="Technical skills"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+    <p id="role">Backend Software Engineer</p>
+    <ul aria-label="Technical skills"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li></ul>
     <footer>
       <a id="email" href="mailto:muheetmehraj93@gmail.com">muheetmehraj93@gmail.com</a>
       <div class="actions">
@@ -135,6 +138,10 @@ button:hover {box-shadow:inset 0 0 0 2px #968aed}
           <span aria-live="polite">Copy email</span>
         </button>
       </div>
+      <nav aria-label="Professional links">
+        <a href="https://github.com/Muheet-Mehraj">GitHub</a>
+        <a href="https://linkedin.com/in/muheet-mehraj">LinkedIn</a>
+      </nav>
     </footer>
   </main>
   <script type="module">const email = document.querySelector('#email');

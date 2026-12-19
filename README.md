@@ -2,7 +2,7 @@
 
 [Open the live profile card](https://muheet-mehraj-profile.springyart512.chatgpt.site)
 
-Switch themes, copy the sample email or download the profile as a vCard. The contact uses a placeholder address.
+Switch themes, copy the email address or download the profile as a vCard.
 
 ![Profile card in light mode](light.png)
 

@@ -11,6 +11,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), SimpleHTTPRequestHandler) as server, 
     page = browser.new_page(permissions=['clipboard-read','clipboard-write'], color_scheme='light')
     url = f'http://127.0.0.1:{server.server_port}'
     page.goto(url)
+    assert page.locator('#email').get_attribute('href') == 'mailto:' + profile['email']
     assert page.locator('li').all_text_contents() == profile['skills']
     for width in [320,375,390,768,1366]:
         page.set_viewport_size({'width':width,'height':800})

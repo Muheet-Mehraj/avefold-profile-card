@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>$first $last · $role</title>
+  <link rel="icon" href="data:,">
+  <script>$theme</script>
+  <style>$styles</style>
+</head>
+<body>
+  <main>
+    <header>
+      $art
+      <button id="theme" aria-label="Dark mode" title="Switch theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="moon" d="M21 13A9 9 0 0 1 11 3a8 8 0 0 0 10 10Z"/>
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></g>
+        </svg>
+      </button>
+    </header>
+    <div class="avatar" aria-hidden="true">$initials</div>
+    <h1><span id="first">$first</span> <span id="last">$last</span></h1>
+    <p id="role">$role</p>
+    <ul aria-label="Technical skills">$badges</ul>
+    <footer>
+      <a id="email" href="mailto:$email">$email</a>
+      <div class="actions">
+        <button id="save">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          Save contact
+        </button>
+        <button id="copy">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg>
+          <span aria-live="polite">Copy email</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+  <script type="module">$contact</script>
+</body>
+</html>

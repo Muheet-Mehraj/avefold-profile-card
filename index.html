@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Muheet Mehraj · Software Engineer</title>
+  <link rel="icon" href="data:,">
+  <script>(() => {
+  const system = matchMedia('(prefers-color-scheme: dark)');
+  const root = document.documentElement;
+  let preference;
+  try { preference = localStorage.getItem('card-theme'); } catch {}
+
+  function apply() {
+    root.dataset.theme = preference || (system.matches ? 'dark' : 'light');
+    document.querySelector('#theme')?.setAttribute('aria-pressed', root.dataset.theme === 'dark');
+  }
+
+  apply(); // Initialize before the first paint.
+  system.addEventListener('change', apply);
+  document.addEventListener('DOMContentLoaded', () => {
+    apply();
+    document.querySelector('#theme').onclick = () => {
+      preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      apply();
+      try { localStorage.setItem('card-theme', preference); } catch {}
+    };
+  });
+})();
+</script>
+  <style>:root {
+  --bg:#efeff8; --paper:#fff; --text:#1c2146; --secondary:#575e78;
+  --line:#e3e4ef; --chip:#f1f1ff; --purple:#5146bd;
+  --sky:#ec97a1; --horizon:#ffd998; --far:#cb8496; --peak:#926598; --near:#514c84;
+}
+[data-theme=dark] {
+  color-scheme:dark;
+  --bg:#101125; --paper:#1f223d; --text:#fafaff; --secondary:#c0c3de;
+  --line:#414462; --chip:#32345b; --purple:#c1bcff;
+  --sky:#181745; --horizon:#ad92ed; --far:#7666b6; --peak:#4c488d; --near:#33356c;
+}
+[data-theme=dark] .moon, :root:not([data-theme=dark]) .sun {display:none}
+* {box-sizing:border-box}
+body {
+  margin:0; min-height:100vh; min-height:100svh; display:grid; place-items:center;
+  background:radial-gradient(#8483ba29 1px,transparent 1px) center/20px 20px,var(--bg);
+  padding:24px 14px; font:16px/1.5 system-ui,sans-serif; color:var(--text);
+}
+main {
+  width:min(100%,460px); min-width:0; text-align:center; overflow-wrap:anywhere;
+  background:var(--paper); border-radius:26px; overflow:hidden;
+  box-shadow:0 18px 60px #14143820,0 2px 5px #1414380a;
+}
+header {position:relative}
+header>svg {width:100%; display:block}
+.avatar {
+  position:relative; margin:-48px auto 0; width:96px; height:96px; border-radius:50%;
+  background:#dcd8ff; color:#292250; border:6px solid var(--paper);
+  display:grid; place-items:center; font:bold 32px Georgia; letter-spacing:-2px;
+}
+h1 {font-size:clamp(26px,7vw,35px); line-height:1.2; letter-spacing:-1.5px; margin:12px 16px 4px}
+p {margin:0 16px; color:var(--secondary)}
+ul {display:flex; justify-content:center; flex-wrap:wrap; gap:8px; padding:0; margin:24px 12px 28px; list-style:none}
+li {padding:7px 12px; border-radius:9px; font-size:13px; font-weight:600; color:var(--purple); background:var(--chip)}
+footer {margin:0 7%; padding:20px 0 30px; border-top:1px solid var(--line)}
+a {color:var(--secondary); text-decoration:none; font-size:15px}
+a:hover {text-decoration:underline}
+.actions {display:grid; grid-template-columns:1.1fr 1fr; gap:10px; margin-top:18px}
+button {
+  display:flex; gap:8px; align-items:center; justify-content:center;
+  border-radius:12px; min-height:48px; font:600 14px system-ui; cursor:pointer;
+  border:1px solid var(--line); background:var(--paper); color:inherit;
+}
+button svg {width:19px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+#theme {position:absolute; right:16px; top:16px; width:44px; min-height:44px; border-radius:50%; background:#161837bd; color:white; border:none}
+#save {background:#5546c9; color:white; border:0}
+button:hover {box-shadow:inset 0 0 0 2px #968aed}
+:focus-visible {outline:3px solid #f08b24; outline-offset:3px}
+@media(max-width:380px) {
+  .actions {grid-template-columns:1fr}
+  li {padding:6px; font-size:12px}
+  ul {gap:4px}
+  .avatar {width:80px; height:80px; margin-top:-40px; font-size:26px}
+}
+</style>
+</head>
+<body>
+  <main>
+    <header>
+      <svg viewBox="0 0 480 184" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="var(--sky)"/><stop offset=".76" stop-color="var(--horizon)"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-7 21 4-2-9 19 6-3-10 20h32L6 35l6 3-9-19 4 2Z"/>
+    <g id="grove"><use href="#pine" y="13"/><use href="#pine" x="16"/><use href="#pine" x="38" y="20"/></g>
+  </defs>
+  <rect width="480" height="184" fill="url(#sky)"/>
+  <circle cx="322" cy="72" r="37" fill="#fffbdf"/>
+  <circle cx="322" cy="72" r="49" fill="#fff" opacity=".14"/>
+  <path fill="var(--far)" d="M0 98L88 49 184 102 227 64 239 70 264 49 339 111 413 60 480 95V184H0Z"/>
+  <path fill="var(--peak)" d="M0 100L49 73 60 76 132 20 180 66 193 64 270 123 320 114 387 52 405 59 480 13V184H0Z"/>
+  <path fill="#fff7ed" d="M60 76L132 20 180 66 145 47 153 61 130 43 108 67 115 49 94 65 98 57ZM342 94L387 52 405 59 438 39 400 78 389 65 372 86 374 74Z"/>
+  <path fill="#171846" opacity=".32" d="M132 20L180 66 193 64 270 123 183 109 148 77 160 80Z"/>
+  <path fill="var(--near)" d="M0 66L113 105 151 100 231 130 324 118 394 93 480 73V184H0Z"/>
+  <g fill="#1c2146">
+    <path d="M0 113L105 135 203 165 290 163 480 106V184H0Z"/>
+    <use href="#grove" transform="translate(0 47) scale(1.6)"/>
+    <use href="#grove" x="63" y="91"/><use href="#grove" x="108" y="111"/>
+    <use href="#grove" x="347" y="103"/><use href="#grove" x="387" y="86"/>
+    <use href="#grove" transform="translate(428 52) scale(1.35)"/>
+  </g>
+</svg>
+
+      <button id="theme" aria-label="Dark mode" title="Switch theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="moon" d="M21 13A9 9 0 0 1 11 3a8 8 0 0 0 10 10Z"/>
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></g>
+        </svg>
+      </button>
+    </header>
+    <div class="avatar" aria-hidden="true">MM</div>
+    <h1><span id="first">Muheet</span> <span id="last">Mehraj</span></h1>
+    <p id="role">Software Engineer</p>
+    <ul aria-label="Technical skills"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+    <footer>
+      <a id="email" href="mailto:muheet@example.com">muheet@example.com</a>
+      <div class="actions">
+        <button id="save">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          Save contact
+        </button>
+        <button id="copy">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg>
+          <span aria-live="polite">Copy email</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+  <script type="module">const email = document.querySelector('#email');
+const copyLabel = document.querySelector('#copy span');
+let reset;
+
+async function copyEmail() {
+  clearTimeout(reset);
+  try {
+    await navigator.clipboard.writeText(email.textContent);
+    copyLabel.textContent = 'Copied!';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(email);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    copyLabel.textContent = 'Copy manually';
+  }
+  reset = setTimeout(() => copyLabel.textContent = 'Copy email', 3000);
+}
+
+function field(id) {
+  return document.getElementById(id).textContent
+    .replace(/[\\;,]/g, '\\$&').replace(/\r?\n/g, '\\n');
+}
+
+function saveContact() {
+  const card = [
+    'BEGIN:VCARD', 'VERSION:3.0',
+    'N:' + field('last') + ';' + field('first') + ';;;',
+    'FN:' + field('first') + ' ' + field('last'),
+    'TITLE:' + field('role'), 'EMAIL:' + field('email'), 'END:VCARD', ''
+  ].join('\r\n');
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([card], {type:'text/vcard;charset=utf-8'}));
+  link.download = document.querySelector('h1').textContent.replaceAll(' ', '-') + '.vcf';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+}
+
+document.querySelector('#copy').onclick = copyEmail;
+document.querySelector('#save').onclick = saveContact;
+</script>
+</body>
+</html>

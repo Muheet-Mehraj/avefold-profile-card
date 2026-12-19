@@ -1,0 +1,7 @@
+{
+  "first": "Muheet",
+  "last": "Mehraj",
+  "role": "Software Engineer",
+  "email": "muheet@example.com",
+  "skills": ["Java", "Spring Boot", "PostgreSQL"]
+}

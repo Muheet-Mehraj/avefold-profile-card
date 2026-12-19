@@ -1,0 +1,24 @@
+<svg viewBox="0 0 480 184" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="var(--sky)"/><stop offset=".76" stop-color="var(--horizon)"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-7 21 4-2-9 19 6-3-10 20h32L6 35l6 3-9-19 4 2Z"/>
+    <g id="grove"><use href="#pine" y="13"/><use href="#pine" x="16"/><use href="#pine" x="38" y="20"/></g>
+  </defs>
+  <rect width="480" height="184" fill="url(#sky)"/>
+  <circle cx="322" cy="72" r="37" fill="#fffbdf"/>
+  <circle cx="322" cy="72" r="49" fill="#fff" opacity=".14"/>
+  <path fill="var(--far)" d="M0 98L88 49 184 102 227 64 239 70 264 49 339 111 413 60 480 95V184H0Z"/>
+  <path fill="var(--peak)" d="M0 100L49 73 60 76 132 20 180 66 193 64 270 123 320 114 387 52 405 59 480 13V184H0Z"/>
+  <path fill="#fff7ed" d="M60 76L132 20 180 66 145 47 153 61 130 43 108 67 115 49 94 65 98 57ZM342 94L387 52 405 59 438 39 400 78 389 65 372 86 374 74Z"/>
+  <path fill="#171846" opacity=".32" d="M132 20L180 66 193 64 270 123 183 109 148 77 160 80Z"/>
+  <path fill="var(--near)" d="M0 66L113 105 151 100 231 130 324 118 394 93 480 73V184H0Z"/>
+  <g fill="#1c2146">
+    <path d="M0 113L105 135 203 165 290 163 480 106V184H0Z"/>
+    <use href="#grove" transform="translate(0 47) scale(1.6)"/>
+    <use href="#grove" x="63" y="91"/><use href="#grove" x="108" y="111"/>
+    <use href="#grove" x="347" y="103"/><use href="#grove" x="387" y="86"/>
+    <use href="#grove" transform="translate(428 52) scale(1.35)"/>
+  </g>
+</svg>

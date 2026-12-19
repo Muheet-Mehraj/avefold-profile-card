@@ -1,0 +1,12 @@
+:root {
+  --bg:#efeff8; --paper:#fff; --text:#1c2146; --secondary:#575e78;
+  --line:#e3e4ef; --chip:#f1f1ff; --purple:#5146bd;
+  --sky:#ec97a1; --horizon:#ffd998; --far:#cb8496; --peak:#926598; --near:#514c84;
+}
+[data-theme=dark] {
+  color-scheme:dark;
+  --bg:#101125; --paper:#1f223d; --text:#fafaff; --secondary:#c0c3de;
+  --line:#414462; --chip:#32345b; --purple:#c1bcff;
+  --sky:#181745; --horizon:#ad92ed; --far:#7666b6; --peak:#4c488d; --near:#33356c;
+}
+[data-theme=dark] .moon, :root:not([data-theme=dark]) .sun {display:none}
